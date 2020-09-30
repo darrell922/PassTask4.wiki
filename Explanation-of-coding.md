@@ -1,1 +1,1 @@
-Welcome to the PassTask4 wiki!
+[[image/3-11.PNG]]
